@@ -1,7 +1,7 @@
 /* eslint-disable no-unused-vars */
 import { useState } from "react";
 
-const API = "http://127.0.0.1:8000/predict";
+const API = "https://medbackend-z9x7.onrender.com/predict";
 
 const PREMED_RESTRICTIONS = {
   "Diabetes": {
